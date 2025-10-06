@@ -1,10 +1,6 @@
 <h1 align="center">🕹️ Guaraní Invaders</h1>
 <h3 align="center">🏆 Ganador de la Jahackaton 2025</h3>
 
-<p align="center">
-  <img src="https://i.imgur.com/J0pP7iZ.png" width="600" alt="banner del juego">
-</p>
-
 ---
 
 <h2 align="center">🌵 El Chaco nunca fue tan peligroso... ni tan divertido.</h2>
@@ -51,7 +47,14 @@ Tu misión: llegar hasta tu estancia a pie mientras los mosquitos intentan deten
 🔥 Pantallas animadas: “Reglas”, “Niveles”, “Game Over”
 
 ---
+<h2>🎮 Controles</h2>
 
-<h2 align="center">🎮 Controles</h2> <p align="center"> ⬅️ / ➡️ → <b>mover</b><br> 🆂 → <b>disparar</b><br> 🧀 → <b>atrapar chipa</b><br> 🦟 → <b>evitar mosquitos</b> </p>
+<p>
+⬅️ / ➡️ → <b>mover</b><br>
+🆂 → <b>disparar</b><br>
+🧀 → <b>atrapar chipa</b><br>
+🦟 → <b>evitar mosquitos</b>
+</p>
+
 
 
